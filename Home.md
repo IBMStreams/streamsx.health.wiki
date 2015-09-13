@@ -2,7 +2,7 @@ streamsx.health is a community for all things related to Streams and health care
 
 Areas of discussion have their own pages....pick the discussion, and participate.
 
- - discuss getting information into Streams for analytic processing.
+[Source adaptors](https://github.com/IBMStreams/streamsx.health/wiki/Source-adaptors) -- discuss getting information into Streams for analytic processing.
 
 Analytics -- discuss analytic operators and alogrithms
 
