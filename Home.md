@@ -1,12 +1,10 @@
-## **under construction **
-streamsx.health is a community for all things related to Streams and health care.  
+The goals of the Streams Healthcare Analytics Platform are as follows:
 
-Areas of discussion have their own pages....pick the discussion, and participate.
+* Allow users with little / no Streams experience to be able to effectively design and construct a real-time healthcare analytics application.  Users should be able to create an application with little or no coding.
+* Allow users to focus on the analytics of a Streams Healthcare application.
+* Handle all the plumbing and infrastructure of an application.
+* Define a promote reference architecture and best practises.
 
-[Source adaptors](https://github.com/IBMStreams/streamsx.health/wiki/Source-adaptors) -- discuss getting information into Streams for analytic processing.
+Roadmap:
 
-Analytics -- discuss analytic operators and alogrithms
-
-Visualizations - discuss visualizations for health care Streaam applications
-
-Samples - have an interesting or cool example, or sample
+Details on the platform design and its [roadmap](https://github.com/IBMStreams/streamsx.health/wiki/Streams-Healthcare-Analytics-Platform-Roadmap).
