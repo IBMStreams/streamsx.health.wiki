@@ -5,7 +5,7 @@ Our roadmap and goals are always subject to discussion.  Please open an issue if
 * Allow users with little / no Streams experience to be able to effectively design and construct a real-time healthcare analytics application.  Users should be able to create an application with little or no coding.
 * Allow users to focus on the analytics of a Streams Healthcare application.
 * Handle all the plumbing and infrastructure of an application.
-* Define a promote reference architecture and best practises.
+* Define and promote reference architecture and best practises.
 
 # Platform Design
 
