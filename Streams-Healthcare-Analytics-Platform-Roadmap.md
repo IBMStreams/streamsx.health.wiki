@@ -11,7 +11,12 @@ Our roadmap and goals are always subject to discussion.  Please open an issue if
 
 ![](https://github.com/IBMStreams/streamsx.health/blob/wiki/img/healthroadmap.jpg)
 
-This diagram describes the Streams Healthcare Analytics Platform.  This demonstrates the major components of the platform and the types of services that we would like to provide.  The blue boxes represent services that are part of the platform.  The purple and yellow boxes represent areas where we want our users to focus on.
+
+This diagram describes the Streams Healthcare Analytics Platform.  This demonstrates the major components of the platform and the types of services that we would like to provide.  
+
+The platform is designed to employ the microservice architecture.  A microservice is a small application written in SPL, Java, or Python that fulfills a specific task in a bigger healthcare application.  An application is made up of one of more of microservices, loosely connected to each other using the dynamic connection feature (Import/Export operators) in Streams.  To learn more about the microservice architecture in Streams, refer to this [post](https://developer.ibm.com/streamsdev/2016/09/02/analytics-microservice-architecture-with-ibm-streams/).
+
+In the diagram above, the blue boxes represent services that are part of the platform.  The purple and yellow boxes represent areas where we want our users to focus on.
 
 ## Data Ingest
 
