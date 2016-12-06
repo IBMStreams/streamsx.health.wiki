@@ -9,3 +9,7 @@ The goals of the Streams Healthcare Analytics Platform are as follows:
 # Roadmap:
 
 Details on the platform design and its [roadmap](https://github.com/IBMStreams/streamsx.health/wiki/Streams-Healthcare-Analytics-Platform-Roadmap).
+
+# Ingest:
+
+Details on ingest service framework can be found [here](https://github.com/IBMStreams/streamsx.health/wiki/Ingest-Service-Framework).
