@@ -2,6 +2,8 @@
 
 ![Ingest Service Framework](https://github.com/IBMStreams/streamsx.health/blob/wiki/img/ingestFramework.jpg)
 
+The goal of ingest services is to help customers ingest healthcare related data from common data sources, like bedside monitors, ADT sources, etc.  An ingest service is responsible to acquire data from a data source, transform the data into the standardized data format, and then publish the data for downstream applications to analyze.  To help with this task, we have created a Foundation Ingest Toolkit.
+
 ## Foundation Ingest Toolkit
 
 At the base of the framework is a foundation toolkit for building healthcare ingest service.  This toolkit contains two types of artifacts:
