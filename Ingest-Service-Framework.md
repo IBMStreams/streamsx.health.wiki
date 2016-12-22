@@ -68,6 +68,14 @@ The Bedmaster toolkit is a special case in that there are quite a few existing c
 
 To maintain compatibility, and also to evolve the toolkit for the future, we are going to create a com.ibm.streamsx.eme.service toolkit.  This toolkit will build on top of the existing adapters.  It will consume data from the adapter, translate the data to the new standardized format, and then publish the data out using the **Publish Connector**.  This allows us to maintain compatibility and at the same time, evolve the toolkit to conform to the new framework.
 
+### ViNES Ingest Service
+
+ViNES® from True Process is a scalable, vendor-neutral platform for acquiring, sharing, and storing high-resolution data from biomedical devices.
+
+The following is the architecture diagram outlining how the ViNES ingest service. At a high-level, the service ingests ViNES messages from a ViNES server, parses those messages into the common type definition described above, and publishes the data out using the **Publish Connector**. 
+
+![ViNes Ingest Service](https://github.com/IBMStreams/streamsx.health/blob/wiki/img/Streams_ViNES_Architecture.png)
+
 ## Consuming Data
 
 To consume data from one of the ingest service, downstream service can just make use of the **Subscribe Connector** from the health.ingest foundation toolkit.  The subscribe connector will receive data for topics that the downstream service is interested.  The connector converts the JSON data to the native types, e.g. `Observation_T` for SPL, and sends the data out for further processing.
