@@ -42,23 +42,25 @@ The following is the proposed set of standardized codes, labels, units and descr
 | 2710-2 | SpO2 |
 | 8480-6 | Blood Pressure - Systolic |
 | 8462-4 | Blood Pressure - Diastolic |
-| | Pleth |
-| | Pulse |
-| | ECG Lead I |
-| | ECG Lead II |
-| | ECG Lead III | 
-| | ECG Lead V1 |
-| | ECG Lead V2 | 
-| | ECG Lead V3 | 
-| | ECG Lead V4 | 
-| | ECG Lead V5 | 
-| | ECG Lead V6 | 
-| | ECG Lead V7 | 
-| | ECG Lead V8 | 
-| | ECG Lead V9 | 
-| | ECG Lead AVF | 
-| | ECG Lead AVL | 
-| | ECG Lead AVR |
+| X200-6 | Pleth |
+| X201-4 | Pulse |
+| X100-8 | ECG Lead I |
+| X101-6 | ECG Lead II |
+| X102-4 | ECG Lead III | 
+| X103-2 | ECG Lead V1 |
+| X104-0 | ECG Lead V2 | 
+| X105-7 | ECG Lead V3 | 
+| X106-5 | ECG Lead V4 | 
+| X107-3 | ECG Lead V5 | 
+| X108-1 | ECG Lead V6 | 
+| X109-9 | ECG Lead V7 | 
+| X110-7 | ECG Lead V8 | 
+| X111-5 | ECG Lead V9 | 
+| X112-3 | ECG Lead AVF | 
+| X113-1 | ECG Lead AVL | 
+| X114-9 | ECG Lead AVR |
+
+
 
 **QUESTION**: How do we handle units? Pre-defined per signal type? Or derived based on what the vendor sends?
 
