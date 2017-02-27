@@ -28,6 +28,39 @@ The following provides a high-level overview of this design:
 
 ## Detailed Design
 
+### Standardized codes
+
+The following table is being proposed as an initial set of codes to include in the standardize glossary. These codes are based on the LOINC coding system (loinc.org). A best effort is made to reuse the LOINC codes whenever possible. In cases where no LOINC numeric code exists to represent a vital or waveform, a custom code will be used instead. According to the LOINC manual, user-defined codes should contain a leading alphabetic "X" character. Therefore, in keeping with the spirit of the LOINC documentation, all custom codes will contain a leading "X" character. 
+
+The following is the proposed set of standardized codes, labels, units and descriptions. 
+
+| Code | Label |
+|------|-------|
+| 8867-4 | Heart Rate |
+| 9279-1 | Respiratory Rate |
+| 8310-5 | Temperature | 
+| 2710-2 | SpO2 |
+| 8480-6 | Blood Pressure - Systolic |
+| 8462-4 | Blood Pressure - Diastolic |
+| | Pleth |
+| | Pulse |
+| | ECG Lead I |
+| | ECG Lead II |
+| | ECG Lead III | 
+| | ECG Lead V1 |
+| | ECG Lead V2 | 
+| | ECG Lead V3 | 
+| | ECG Lead V4 | 
+| | ECG Lead V5 | 
+| | ECG Lead V6 | 
+| | ECG Lead V7 | 
+| | ECG Lead V8 | 
+| | ECG Lead V9 | 
+| | ECG Lead AVF | 
+| | ECG Lead AVL | 
+| | ECG Lead AVR |
+
+**QUESTION**: How do we handle units? Pre-defined per signal type? Or derived based on what the vendor sends?
 
 
 ### Proposed changes to *Reading.readingType*
