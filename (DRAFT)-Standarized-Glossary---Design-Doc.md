@@ -1,8 +1,8 @@
 # Standardized Glossary
-The platform currently supports a number of ingest adapters for ingest data from different sources. Each of these adapters parses the data and outputs each sample as an **Observation** tuple. The **Observation** tuple contains an the attribute *Reading.readingType*, which is intended to specify the type of the observation (i.e. ECG Lead I, ABP Systolic, Temperature, etc). 
+The platform currently supports a number of ingest adapters for ingesting data from different sources. These adapters parse the incoming data and output each sample as an **Observation** type. The **Observation** type contains an object attribute called *Reading* that holds the value, timestamp, unit of measure and type of the signal being represented by the Observation. The string attribute *Reading.readingType*, is intended to hold the type of the Observation (i.e. ECG Lead I, ABP Systolic, Temperature, etc). 
 
 ## Problem Statement
-The current method for populating the *Reading.readingType* attribute is to use the naming convention provided by the original source that the data is being ingested from. This makes it very difficult for downstream applications to determine the specific vital sign or waveform signal that is being represented by the **Observation** type.
+The current method for populating the *Reading.readingType* attribute is to use the naming convention provided by the original source that the data is being ingested from. This makes it difficult for downstream applications to determine the specific vital sign or waveform that is being represented by the **Observation** type. This problem is further exacerbated when multiple sources from different ingest adapters are being used, as the downstream application now needs to know about each of those sources. 
 
 ## Goals
 The goals that this design achieves are as follows: 
@@ -23,7 +23,7 @@ The following provides a high-level overview of this design:
 
 ## Architecture
 
-***TODO***
+![](https://github.com/IBMStreams/streamsx.health/blob/wiki/img/standardized_codes_arch.png)
 
 
 ## Detailed Design
