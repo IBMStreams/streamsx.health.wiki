@@ -62,12 +62,6 @@ Ingest services are built on top of the streamsx.health.ingest toolkit.  An inge
 * translate the data into the standardized format (in this case: `Observation_T`)
 * publish the data using the **Publish Connector** from the foundation toolkit  
 
-### Bedmaster Ingest Service
-
-The Bedmaster toolkit is a special case in that there are quite a few existing customers using the toolkit.  If we change the export data format of the adapters, customers will be forced to migrate their applications.  
-
-To maintain compatibility, and also to evolve the toolkit for the future, we are going to create a com.ibm.streamsx.eme.service toolkit.  This toolkit will build on top of the existing adapters.  It will consume data from the adapter, translate the data to the new standardized format, and then publish the data out using the **Publish Connector**.  This allows us to maintain compatibility and at the same time, evolve the toolkit to conform to the new framework.
-
 ### ViNES Ingest Service
 
 ViNES® from True Process is a scalable, vendor-neutral platform for acquiring, sharing, and storing high-resolution data from biomedical devices.
