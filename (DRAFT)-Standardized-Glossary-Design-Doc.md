@@ -293,7 +293,7 @@ Reading: {
 
 The following table provides a description for the attributes found in the proposed *Reading.readingType* object:
 
-<Samantha:  For standardized code, I propose the value for the Streams coding system should be "streamsx.health.readingType.v1".  We need a namespace to identify our codes.  I am wondering if we should consider having a version of the coding system.  What if we need to evolve our codes, how do we tell what version of coding system we are using?>
+Samantha:  For standardized code, I propose the value for the Streams coding system should be "streamsx.health.readingType.v1".  We need a namespace to identify our codes.  I am wondering if we should consider having a version of the coding system.  What if we need to evolve our codes, how do we tell what version of coding system we are using?
 
 |Name|Type|Description|
 |----|----|-----------|
