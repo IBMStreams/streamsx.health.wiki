@@ -295,6 +295,12 @@ The following table provides a description for the attributes found in the propo
 
 `_Samantha:  For standardized code, I propose the value for the Streams coding system should be "streamsx.health.readingType.v1".  We need a namespace to identify our codes.  I am wondering if we should consider having a version of the coding system.  What if we need to evolve our codes, how do we tell what version of coding system we are using?_`
 
+> _James: I agree that we should include a namespace and version. I recommend we try to keep the name of the system short as this name will appear in every single **Observation** tuple. I would also like to have a clear separator between the namespace and the version. Here is the pattern I am proposing: "streamsx.health/X.x", where X.x is the version. For example:
+
+> streamsx.health/1.0, streamsx.health/1.1, etc
+
+> With this scheme, the string can easily be split into tokens allowing the user to check either system name or version number (or both). If it ever became necessary to add additional tokens, this schema allows us to do that without breaking compatibility._
+
 
 |Name|Type|Description|
 |----|----|-----------|
