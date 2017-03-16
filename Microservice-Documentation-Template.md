@@ -37,3 +37,13 @@
 * How to execute the service at the command line
 
 # Setting up for Development
+
+* How to set up project in Streams Studio
+
+# Debug and Problem Determination
+
+* if it is available
+
+# Sample 
+
+* Sample to use if it's avaible
