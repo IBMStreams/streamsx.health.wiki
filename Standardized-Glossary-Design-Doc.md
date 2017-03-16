@@ -306,6 +306,13 @@ The following table provides a description for the attributes found in the propo
 |----|----|-----------|
 |**Reading**|||
 |&nbsp;&nbsp;*readingType*|rstring||
-|&nbsp;&nbsp;&nbsp;&nbsp;*system*|rstring|Specifies the coding system being used. If the standardized coding system proposed by this document is used, then this attribute will be populated with a value of ***streams***. In the case where there is no mapping from vendor code to a standardized code, then this attribute should be populated with the name of the originating vendor (i.e. "vines", "physionet", etc).|
+|&nbsp;&nbsp;&nbsp;&nbsp;*system*|rstring|Specifies the coding system being used. If the standardized coding system proposed by this document is used, then this attribute will be populated with a value of ***streamsx.health/1.0***. In the case where there is no mapping from vendor code to a standardized code, then this attribute should be populated with the name of the originating vendor (i.e. "vines", "physionet", etc).|
 |&nbsp;&nbsp;&nbsp;&nbsp;code|rstring|Populated with the code that indicates the type of signal being represented by this **Observation** tuple. This attribute should be populated with one of the standardized codes or with the vendor code in the case where no mapping could be performed.|
 | ... ||
+
+
+#### Naming convention for Reading.readingType.system
+
+When the value of *Reading.readyingType.code* is set using one of the platform-specific codes, the *system* attribute should be set to a value of: **streamsx.health/X.x**, where **X.x** is the version of the system. In the initial release that implements this proposal, the *system* attribute will have a value of: **streamsx.health/1.0**. 
+
+In the case where there is no mapping from vendor code to a standardized code, then the *system* attribute should be populated with the name of the originating vendor (i.e. "vines", "physionet", etc). A version does not need to be specified in this case. 
