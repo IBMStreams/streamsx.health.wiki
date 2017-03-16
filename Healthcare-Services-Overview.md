@@ -1,0 +1,37 @@
+# March 2017 - Pre-Release Checklist
+
+## General
+
+[ ] Review documentation for each component (ingest, analyze, etc.)
+
+
+## Ingest
+
+| Service | # of Tests Run | Doc Updated? | Owner | Comments |
+| --- | :---: | :---: | :---: | --- |
+| com.ibm.streamsx.health.ingest | 0 | No | Samantha | |
+| com.ibm.streamsx.health.spl | 0 | No | Samantha | |
+| com.ibm.streamsx.health.ingest.physionet | 0 | No | Samantha | |
+| com.ibm.streamsx.health.ingest.vines | 0 | No | Samantha | |
+
+## Analyze
+
+| Service | # of Tests Run | Doc Updated? | Owner | Comments |
+| --- | :---: | :---: | :---: | --- |
+| com.ibm.streamsx.health.analytics.ecg | 0 | No | James | |
+| com.ibm.streamsx.health.analyze.rules.vitals.spl | 0 | No | James | |
+| com.ibm.streamsx.health.analyze.watsonexplorer | 0 | No | James | |
+
+## Simulate
+
+| Service | # of Tests Run | Doc Updated? | Owner | Comments |
+| --- | :---: | :---: | :---: | --- |
+| com.ibm.streamsx.health.simulate.beacon | 0 | No | James | |
+
+
+## Samples
+
+| Service | # of Tests Run | Doc Updated? | Owner | Comments |
+| --- | :---: | :---: | :---: | --- |
+| PatientsMonitoringDemo | 0 | No | Samantha | |
+| HealthcareJupyterDemo | 0 | No | Samantha | |
