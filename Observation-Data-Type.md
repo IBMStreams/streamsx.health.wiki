@@ -22,3 +22,29 @@ The following is the schema of the common **Observation** data type that all ing
 |&nbsp;&nbsp;&nbsp;&nbsp;code|string|The code representing the type of the reading (i.e. HR, ECG Lead I, etc)|
 |&nbsp;&nbsp;value|float|The value of the reading|
 |&nbsp;&nbsp;uom|rstring|The unit of measure for the reading|
+
+### JSON Format
+
+```
+{
+  "patientId" : string,
+  "device" : {
+    "id" : string,
+    "locationId" : string
+  },
+  "readingSource" : {
+    "id" : string,
+    "sourceType" : string,
+    "deviceId" : string
+  },
+  "reading" : {
+    "ts" : numeric,
+    "readingType" : {
+      "system" : string,
+      "code" : string
+    },
+    "value" : numeric,
+    "uom" : string
+  }
+}
+```
