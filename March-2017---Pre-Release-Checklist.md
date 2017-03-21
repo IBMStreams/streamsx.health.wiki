@@ -34,4 +34,5 @@
 | Service | # of Tests Run | Doc Updated? | Owner | Comments |
 | --- | :---: | :---: | :---: | --- |
 | PatientsMonitoringDemo | 0 | No | Samantha | |
-| HealthcareJupyterDemo | 0 | No | Samantha | |
+| HealthcareJupyterDemo | 0 | Yes | Samantha | [x] |
+| HealthcareJupyterDemo.rules | Yes | No | Samantha | [x] |
