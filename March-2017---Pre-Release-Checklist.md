@@ -21,13 +21,13 @@
 | --- | :---: | :---: | :---: | --- |
 | streamsx.health.analytics.ecg | 0 | No | James | |
 | streamsx.health.analyze.rules.vitals.spl | 0 | No | James | |
-| streamsx.health.analyze.watsonexplorer | 0 | No | James | |
+| streamsx.health.analyze.watsonexplorer | 0 | Yes | James | |
 
 ## Simulate
 
 | Service | # of Tests Run | Doc Updated? | Owner | Comments |
 | --- | :---: | :---: | :---: | --- |
-| streamsx.health.simulate.beacon | 0 | No | James | |
+| streamsx.health.simulate.beacon | 0 | Yes | James | |
 
 
 ## Samples
