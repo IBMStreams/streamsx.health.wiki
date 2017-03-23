@@ -20,7 +20,7 @@
 | Service | # of Tests Run | Doc Updated? | Owner | Comments |
 | --- | :---: | :---: | :---: | --- |
 | streamsx.health.analytics.ecg | 0 | No | James | |
-| streamsx.health.analyze.rules.vitals.spl | 0 | No | James | |
+| streamsx.health.analyze.rules.vitals.spl | 0 | Yes | James | |
 | streamsx.health.analyze.watsonexplorer | 0 | Yes | James | |
 
 ## Simulate
