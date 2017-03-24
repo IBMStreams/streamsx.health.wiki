@@ -11,9 +11,9 @@
 | --- | :---: | :---: | :---: | --- |
 | streamsx.health.ingest | 0 | No | Samantha | |
 | streamsx.health.ingest.kafka | 0 | Yes | Samantha | |
-| streamsx.health.ingest.hapi | 0 | Yes | Samantha | |
-| streamsx.health.ingest.physionet | 0 | No | Samantha | |
-| streamsx.health.ingest.vines | 0 | No | Samantha | |
+| streamsx.health.ingest.hapi | 0 | Yes | Samantha | OK |
+| streamsx.health.ingest.physionet | 0 | Yes | Samantha | OK |
+| streamsx.health.ingest.vines | 0 | No | James | |
 
 ## Analyze
 
