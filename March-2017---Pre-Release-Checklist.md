@@ -36,4 +36,4 @@
 | --- | :---: | :---: | :---: | --- |
 | PatientsMonitoringDemo | 0 | Yes | Samantha | OK |
 | PatientsMonitoringDemo.rules | 0 | Yes | Samantha | OK |
-| HealthcareJupyterDemo | 0 | No | Samantha |  |
+| HealthcareJupyterDemo | 0 | Yes | Samantha | OK |
