@@ -38,8 +38,8 @@
 
 ## Samples
 
-| Service | # of Tests Run | Doc Updated? | Owner | Comments |
+| Service | # of Tests Pass/Run | Doc Updated? | Owner | Comments |
 | --- | :---: | :---: | :---: | --- |
 | PatientsMonitoringDemo | 0 | Yes | Samantha | OK |
 | PatientsMonitoringDemo.rules | 0 | Yes | Samantha | OK |
-| HealthcareJupyterDemo | 0 | Yes | Samantha | OK |
+| HealthcareJupyterDemo | 1/1 | Yes | Samantha | OK |
