@@ -32,13 +32,13 @@ type Location = rstring id, rstring name, rstring locationType;
 
 ```
 
-* `Observation_T` - An observation represents a vital / waveform reading for a specific data source from a device.  It contains information about the device, the patient connected to the device, the data source of which the reading is collected from, and the actual reading.
+* `Observation` - An observation represents a vital / waveform reading for a specific data source from a device.  It contains information about the device, the patient connected to the device, the data source of which the reading is collected from, and the actual reading.
 
-* `Reading_T` - A reading from a datasource on a device.  It provides information on timestamp, the type of reading this is, the reading value, and unit of measure.
+* `Reading` - A reading from a datasource on a device.  It provides information on timestamp, the type of reading this is, the reading value, and unit of measure.
 
-* `Device_T` - Represents the device that is generating the data.  It provides information on the device id and the location of the device.
+* `Device` - Represents the device that is generating the data.  It provides information on the device id and the location of the device.
 
-* `ReadingSource_T` - A reading source represents a data source from a device.  A device can have one more more data sources (e.g. ECG devices can have 12 channels).  A reading source provides information on the source id, source type, and a device Id (to help us associate the data source back to its parent device.)
+* `ReadingSource` - A reading source represents a data source from a device.  A device can have one more more data sources (e.g. ECG devices can have 12 channels).  A reading source provides information on the source id, source type, and a device Id (to help us associate the data source back to its parent device.)
 
 * `Patient_T` - Represents a patient connected to the device.
 
