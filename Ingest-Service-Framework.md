@@ -25,7 +25,7 @@ type Device_T = rstring id, rstring locationId;
 
 type ReadingSource_T = rstring id, rstring sourceType, rstring deviceId;
 
-type Patient_T = set<rstring> ids, rstring name, rstring gender, rstring DOB, 
+type Patient_T = rstring id, rstring name, rstring gender, rstring DOB, 
     rstring status ;	
 
 type Location_T = rstring id, rstring name, rstring locationType;	
