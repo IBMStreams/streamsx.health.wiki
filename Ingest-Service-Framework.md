@@ -16,19 +16,19 @@ At the base of the framework is a foundation toolkit for building healthcare ing
 Here's a list of common type definition in SPL:
 
 ```
-type Observation_T = Device_T device, rstring patientId, 
-    ReadingSource_T readingSource, Reading_T reading;
+type Observation = Device device, rstring patientId, 
+    ReadingSource readingSource, Reading reading;
 
-type Reading_T = int64 ts, rstring readingType, float64 value, rstring uom;
+type Reading = int64 ts, rstring readingType, float64 value, rstring uom;
 
-type Device_T = rstring id, rstring locationId;	
+type Device = rstring id, rstring locationId;	
 
-type ReadingSource_T = rstring id, rstring sourceType, rstring deviceId;
+type ReadingSource = rstring id, rstring sourceType, rstring deviceId;
 
-type Patient_T = rstring id, rstring name, rstring gender, rstring DOB, 
+type Patient = rstring id, rstring name, rstring gender, rstring DOB, 
     rstring status ;	
 
-type Location_T = rstring id, rstring name, rstring locationType;	
+type Location = rstring id, rstring name, rstring locationType;	
 
 ```
 
