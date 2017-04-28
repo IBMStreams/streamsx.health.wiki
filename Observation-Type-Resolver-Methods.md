@@ -1,4 +1,4 @@
-# Observation Type Resolver Methods/Functions
+# Observation Type Resolver Methods
 
   * [Java Methods](#java-methods)
   * [Java/SPL Methods](#javaspl-methods)
