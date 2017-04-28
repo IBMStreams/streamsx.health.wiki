@@ -37,6 +37,7 @@ The following is the proposed set of standardized codes, labels, units and descr
 |------|-------|
 | 8867-4 | Heart Rate |
 | 9279-1 | Respiratory Rate |
+| 76270-8 | Impedance Respiratory wave (Resp) |
 | 8310-5 | Temperature | 
 | 2710-2 | SpO2 |
 | 8480-6 | Blood Pressure - Systolic |
