@@ -11,7 +11,7 @@ This service ingests Observation data from a FHIR server.  The service will:
     * Get a list of observations updated since the last time we query the server for that patient
     * For each observation, construct the Streams Observation obect
     * Publish observation data for downstream applications to consume  
-*The service queries for observation records on each tuple it receives
+    *The service queries for observation records on each tuple it receives
 
 *Observation Value Type*
 
