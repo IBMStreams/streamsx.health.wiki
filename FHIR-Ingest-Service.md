@@ -13,6 +13,7 @@ This service ingests Observation data from a FHIR server.  The service will:
     * Publish observation data for downstream applications to consume  
     *The service queries for observation records on each tuple it receives
 
+
 *Observation Value Type*
 
 | value | Data Type in Streams |
