@@ -38,16 +38,16 @@ type Location = rstring id, rstring name, rstring locationType;
 
 |Streams Observation Type Attributes|FHIR Observation Type Attributes|Comments|
 |-----------------------------------|--------------------------------|--------|
-|Observation.reading.ts             |Observation.EffectiveDateTime   |        |
-|Observation.reading.readingType    |Observation.code                |ReadingType should rename to code?  Missing system information|
-|Observation.reading.value          |Observation.valueQuantity.value |The value field supports data type other than numeric values.  It can be string, datetime, or attachments.  Current Streams framework cannot support other data types|
-|Observation.reading.uom            |Observation.valueQuantity.code  |UOM also has a system associated with it.  Current Streams framework does not support passing on that information|
-|Observation.readingSource.id       |?                                ||
-|Observation.readingSource.sourceType|?                               ||
-|Observation.readingSource.deviceId |Observation.device.id            ||
-|Observation.device.id              |Observation.device.id            |Why do we need this twice?|
-|Observation.device.locationId      |Observation.device.location.id   ||
-|Observation.patientId              |Observation.subject.id           ||
+|o.reading.ts             |o.EffectiveDateTime   |        |
+|o.reading.readingType    |o.code                |ReadingType should rename to code?  Missing system information|
+|o.reading.value          |o.valueQuantity.value |The value field supports data type other than numeric values.  It can be string, datetime, or attachments.  Current Streams framework cannot support other data types|
+|o.reading.uom            |o.valueQuantity.code  |UOM also has a system associated with it.  Current Streams framework does not support passing on that information|
+|o.readingSource.id       |?                                ||
+|o.readingSource.sourceType|?                               ||
+|o.readingSource.deviceId |o.device.id            ||
+|o.device.id              |o.device.id            |Why do we need this twice?|
+|o.device.locationId      |o.device.location.id   ||
+|o.patientId              |o.subject.id           ||
 
 
 
