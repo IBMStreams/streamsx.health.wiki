@@ -18,6 +18,7 @@ This service ingests Observation data from a FHIR server.  The service will:
 [FHIR Observation Specification](https://www.hl7.org/fhir/observation.html)
 
 *Streams Observation Data Type*
+````
 type Observation = Device device, rstring patientId, 
     ReadingSource readingSource, Reading reading;
 
@@ -31,8 +32,10 @@ type Patient = rstring id, rstring name, rstring gender, rstring DOB,
     rstring status ;	
 
 type Location = rstring id, rstring name, rstring locationType;	
+````
 
 *Mapping*
+
 |Streams Observation Type Attributes|FHIR Observation Type Attributes|Comments|
 |-----------------------------------|--------------------------------|--------|
 |Observation.reading.ts             |Observation.EffectiveDateTime   |        |
