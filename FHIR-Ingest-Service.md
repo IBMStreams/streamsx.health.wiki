@@ -13,17 +13,38 @@ This service ingests Observation data from a FHIR server.  The service will:
     * Publish observation data for downstream applications to consume  
     * The service queries for observation records on each tuple it receives
 
+**Mapping FHIR Observation to Streams Type**
 
-*Observation Value Type*
+[FHIR Observation Specification](https://www.hl7.org/fhir/observation.html)
 
-| value | Data Type in Streams |
-|-------|----------------------|
-|valueQuantity|Numeric|
-|valueCodeableConcept| Text|
-|valueString | Text |
-|valueRange | Text? |
-|valueRatio | Text? |
-|valueSampledData | Numeric - this is time series data, how to interpret? |
-|valueTime | Text ? |
-|valuePeriod | Text?
+*Streams Observation Data Type*
+type Observation = Device device, rstring patientId, 
+    ReadingSource readingSource, Reading reading;
+
+type Reading = int64 ts, rstring readingType, float64 value, rstring uom;
+
+type Device = rstring id, rstring locationId;	
+
+type ReadingSource = rstring id, rstring sourceType, rstring deviceId;
+
+type Patient = rstring id, rstring name, rstring gender, rstring DOB, 
+    rstring status ;	
+
+type Location = rstring id, rstring name, rstring locationType;	
+
+*Mapping*
+|Streams Observation Type Attributes|FHIR Observation Type Attributes|Comments|
+|-----------------------------------|--------------------------------|--------|
+|Observation.reading.ts             |Observation.EffectiveDateTime   |        |
+|Observation.reading.readingType    |Observation.code                |ReadingType should rename to code?  Missing system information|
+|Observation.reading.value          |Observation.valueQuantity.value |The value field supports data type other than numeric values.  It can be string, datetime, or attachments.  Current Streams framework cannot support other data types|
+|Observation.reading.uom            |Observation.valueQuantity.code  |UOM also has a system associated with it.  Current Streams framework does not support passing on that information|
+|Observation.readingSource.id       |?                                ||
+|Observation.readingSource.sourceType|?                               ||
+|Observation.readingSource.deviceId |Observation.device.id            ||
+|Observation.device.id              |Observation.device.id            |Why do we need this twice?|
+|Observation.device.locationId      |Observation.device.location.id   ||
+|Observation.patientId              |Observation.subject.id           ||
+
+
 
