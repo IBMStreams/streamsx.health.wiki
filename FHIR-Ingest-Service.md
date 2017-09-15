@@ -41,7 +41,7 @@ type Location = rstring id, rstring name, rstring locationType;
 |o.reading.ts             |o.EffectiveDateTime   |        |
 |o.reading.readingType    |o.code / o.component[x].code   |ReadingType should rename to code?  Missing system information|
 |o.reading.value          |o.valueQuantity.value / o.component[x].value |The value field supports data type other than numeric values.  It can be string, datetime, or attachments.  Current Streams framework cannot support other data types|
-|o.reading.uom            |o.valueQuantity.code / o.component[x].value.code  |UOM also has a system associated with it.  Current Streams framework does not support passing on that information|
+|o.reading.uom            |o.valueQuantity.unit / o.component[x].value.unit  |UOM also has a system associated with it.  Current Streams framework does not support passing on that information|
 |o.readingSource.id       |o.deviceMetric.identifier                 |deviceMetric describes the physical channel on the device|
 |o.readingSource.sourceType|o.deviceMetric.type.code                 ||
 |o.readingSource.deviceId |o.device.id            ||
