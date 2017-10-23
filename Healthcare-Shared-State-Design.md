@@ -1,7 +1,7 @@
 ```
 Namespace
 |---- patient index
-|---- patient_id
+|---- patients/patient_id
       |---- alert
             |---- index
       |---- data
@@ -14,4 +14,6 @@ Namespace
       |---- current
             |---- alert
             |---- status
+|---- audit/patient_id
+
 ```
