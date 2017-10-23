@@ -14,6 +14,9 @@ Namespace
       |---- current
             |---- alert
             |---- status
+            |---- analytics
 |---- audit/patient_id
+|---- apps/app_name
+      |---- patient_id
 
 ```
