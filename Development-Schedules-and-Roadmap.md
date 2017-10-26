@@ -35,6 +35,9 @@ Main Goal:  Initial end-to-end application built using this framework
 
 ## M4 (1H 2018) - Version v0.3
 
+* API Formalization
 * Microservices infrastructure work
 * Application HA
 * FHIR support and patient discovery service
+* Data Replay
+
