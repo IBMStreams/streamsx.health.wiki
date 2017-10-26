@@ -20,6 +20,9 @@ Main Goal:  Adapters and code clean up
 Main Goal:  Initial end-to-end application built using this framework
 
 * Simple Dashboard to show > 1 patient - simulating hospital ward
+* Simple Analytics (R-Peak)
+* Rules and ODM Integration
+
 
 ## M3 (2H 2017) - Version v0.2
 
