@@ -6,6 +6,7 @@
 # Dependencies
 
 * What other toolkits / libraries this service depends on?
+couple words of how im deal with
 
 # Expected Input
 
