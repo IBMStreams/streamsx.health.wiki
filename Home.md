@@ -1,10 +1,15 @@
 # Goals
+
 The goals of the Streams Healthcare Analytics Platform are as follows:
 
 * Allow users with little / no Streams experience to be able to effectively design and construct a real-time healthcare analytics application.  Users should be able to create an application with little or no coding.
 * Allow users to focus on the analytics of a Streams Healthcare application.
 * Handle all the plumbing and infrastructure of an application.
-* Define and promote reference architecture and best practises.
+* Define and promote reference architecture and best practices.
+
+# v0.1 release overview
+- Read this article describing the layout of the first release
+- Getting started with the healthcare platform
 
 # Roadmap:
 
