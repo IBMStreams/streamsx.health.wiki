@@ -9,7 +9,7 @@ The goals of the Streams Healthcare Analytics Platform are as follows:
 
 # Overview
 
-Read this article for [an overview of the platform](https://github.com/IBMStreams/streamsx.health/wiki/First-Release-Overview)
+Read this article for [an overview of the platform](https://github.com/IBMStreams/streamsx.health/wiki/First-Release-Overview).
 
 # Getting started
 
